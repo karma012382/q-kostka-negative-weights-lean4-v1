@@ -1,0 +1,69 @@
+{
+  "title": "Negative weights of Q-Kostka polynomials and two-column Macdonald coefficients",
+  "creators": [
+    {
+      "name": "Kim, Kangsu",
+      "affiliation": "KΛRMA Research",
+      "orcid": "0009-0003-3133-8151"
+    }
+  ],
+  "version": "1.0.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "A weight classification for negative Q-Kostka coefficients, a first-part correction scoped to arXiv:2304.07439v1, short-input and hook bounds, and formulas for two-column Macdonald coefficients. Includes an exact integer verifier and a Grade C Lean recurrence model.",
+  "keywords": [
+    "Q-Kostka polynomials",
+    "Schur Q-functions",
+    "Macdonald polynomials",
+    "symmetric functions"
+  ],
+  "publication_date": "2026-12-29",
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2612.36091",
+      "scheme": "arxiv",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:2304.07439",
+      "scheme": "arxiv",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1007/s00605-023-01843-0",
+      "scheme": "doi",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:math/0203046",
+      "scheme": "arxiv",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.5802/alco.320",
+      "scheme": "doi",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:2307.06517",
+      "scheme": "arxiv",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1017/fms.2025.8",
+      "scheme": "doi",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1090/S0894-0347-01-00373-3",
+      "scheme": "doi",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1142/9789812775405_0007",
+      "scheme": "doi",
+      "relation": "cites"
+    }
+  ],
+  "license": "MIT"
+}

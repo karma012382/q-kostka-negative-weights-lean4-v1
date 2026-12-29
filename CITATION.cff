@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: Please cite this software and its accompanying paper when using the results or certificates.
+title: Negative weights of Q-Kostka polynomials and two-column Macdonald coefficients
+type: software
+authors:
+  - family-names: Kim
+    given-names: Kangsu
+    affiliation: "KΛRMA Research"
+    orcid: "https://orcid.org/0009-0003-3133-8151"
+    email: "KARMA082@proton.me"
+version: 1.0.0
+date-released: '2026-12-29'
+license: MIT
+abstract: 'A weight classification for negative Q-Kostka coefficients, a first-part correction scoped to arXiv:2304.07439v1, short-input and hook bounds, and formulas for two-column Macdonald coefficients. Includes an exact integer verifier and a Grade C Lean recurrence model.
+
+
+  AI-Assistance Disclosure
+
+
+  Large language models (Claude Opus, Gemini, and GPT/Codex) were used in proof search, exact-integer verification, Lean 4 formalization, and drafting. KΛRMA Research directed the research, set the verification standards, reviewed all results, and takes full responsibility for the content.'
