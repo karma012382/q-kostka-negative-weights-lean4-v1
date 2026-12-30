@@ -10,7 +10,7 @@
   "version": "1.0.0",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "A weight classification for negative Q-Kostka coefficients, a first-part correction scoped to arXiv:2304.07439v1, short-input and hook bounds, and formulas for two-column Macdonald coefficients. Includes an exact integer verifier and a Grade C Lean recurrence model.",
+  "description": "A weight classification for negative Q-Kostka coefficients, a first-part correction scoped to arXiv:2304.07439v1, short-input and hook bounds, and formulas for two-column Macdonald coefficients. Includes an exact integer verifier and a Lean recurrence model.",
   "keywords": [
     "Q-Kostka polynomials",
     "Schur Q-functions",
