@@ -8,10 +8,10 @@ authors:
     affiliation: "KΛRMA Research"
     orcid: "https://orcid.org/0009-0003-3133-8151"
     email: "KARMA082@proton.me"
-version: 1.0.0
-date-released: '2026-12-29'
+version: 1.0.1
+date-released: '2026-12-30'
 license: MIT
-abstract: 'A weight classification for negative Q-Kostka coefficients, a first-part correction scoped to arXiv:2304.07439v1, short-input and hook bounds, and formulas for two-column Macdonald coefficients. Includes an exact integer verifier and a Lean recurrence model.
+abstract: 'Negative Q-Kostka coefficients occur exactly at weights 35, 36 and all weights from 44 onward. We correct the first-part stability formula in arXiv:2304.07439v1, prove short-input and hook bounds and give formulas for two-column Macdonald coefficients. The supplement includes an exact integer verifier and a Lean recurrence model.
 
 
   AI-Assistance Disclosure

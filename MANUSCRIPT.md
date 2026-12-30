@@ -2,13 +2,13 @@
 
 Kangsu Kim · KΛRMA Research · ORCID [0009-0003-3133-8151](https://orcid.org/0009-0003-3133-8151) · [KARMA082@proton.me](mailto:KARMA082@proton.me)
 
-29 December 2026 | v1.0.0
+30 December 2026 | v1.0.1
 
 ## Abstract
 
 The weights $N$ for which a $Q$-Kostka polynomial can have a negative coefficient form the set $\lbrace 35,36\rbrace\cup\lbrace N\in\mathbb{Z}:N\ge44\rbrace$. We compute signed horizontal strips through weight 44 and propagate a single pair above this range. The same recurrence gives a boundary term for first-part stability and a degree-preserving injection for inputs of length three. For the $(1,n)$-Macdonald family we compute a hook determinant and two-column coefficients of a symmetric kernel. Cancellation along a Young diagram determines the last two coefficients of an auxiliary polynomial.
 
-**Source note.** Theorem 2 corrects Proposition 3.7 of Jiang, Jing and Liu [JJL] as stated in arXiv:2304.07439v1, which carries the journal reference Monatsh. Math. 201 (2023), 109–125. A search of arXiv, GitHub, and Zenodo on 29 December 2026 found no prior proof of the exact negative-weight classification $\lbrace 35, 36\rbrace \cup \lbrace N \ge 44\rbrace$ or the Theorem 2 correction.
+**Source note.** Theorem 2 corrects Proposition 3.7 of Jiang, Jing and Liu [JJL] as stated in arXiv:2304.07439v1, which carries the journal reference Monatsh. Math. 201 (2023), 109–125. To our knowledge, the classification $\{35,36\}\cup\{N\ge44\}$ and the correction in Theorem 2 have not been published before.
 
 ## 1. The weight problem
 
@@ -249,11 +249,11 @@ $$
 
 Subtracting the denominator reciprocal sum is legitimate because each occurrence has been paired. The top terms of $E_A$ are $Tz^{d-1}+TA^*z^{d-2}$. Substitution in (4) gives $H_{d-1}=0$, $H_d=-T$ and zero thereafter. ∎
 
-The boundary computation uses no character transfer beyond its length range. The sign of the general two-column difference for $b\ge3$ is left open.
+The boundary calculation uses character transfer within its stated length range. The sign of the general two-column difference for $b\ge3$ remains open.
 
 ## Appendix A. Finite certificate
 
-The accompanying `verify.py` enumerates decreasing lists by choosing the first part and recurring with a smaller cap. Each list is produced once. For a tail row and every nonzero entry indexed by $\xi$, the algorithm chooses each $\nu_i$ in $[\xi_{i+1},\xi_i]$, rejects ties and deletes a terminal zero. It inserts $m+|\xi|-|\nu|$ into $\nu$ with the sign in (1). Every omitted target is zero by this exhaustive inverse description. The program independently translates the modes of $Q_\xi$, including zero modes and contractions, and compares the branching multiplicities.
+The accompanying `verify.py` enumerates decreasing lists by choosing the first part and recurring with a smaller cap. Each list is produced once. For a tail row and every nonzero entry indexed by $\xi$, the algorithm chooses each $\nu_i$ in $[\xi_{i+1},\xi_i]$, rejects ties and deletes a terminal zero. It inserts $m+|\xi|-|\nu|$ into $\nu$ with the sign in (1). Every omitted target is zero by this exhaustive inverse description. The program also translates the modes of $Q_\xi$, including zero modes and contractions, and compares the branching multiplicities.
 
 | Weight | Nonzero pairs | Negative terms |
 | --- | ---: | ---: |
@@ -280,7 +280,7 @@ The accompanying `verify.py` enumerates decreasing lists by choosing the first p
 
 The one-row check uses Schur branching for all admissible partners of weight at most 5 (435 cases). The two-column check covers all 222 admissible choices in this diagram range. The three determinant branches are checked for $1\le b\le a\le6$ in sizes 4 through 6, including direct character comparisons for $a+b\le5$. Identity (2) and the series endpoints are checked separately through size 14, the latter starting at size 2.
 
-**Grade C formal supplement.** The Lean 4.35 recurrence is a function on lists with integer coefficient lists as output. It verifies negative examples at 35, 36 and 44 and one witness for every weight above 44 by common insertion. It also evaluates the weight-nine boundary pair and proves elementary inequalities and scalar cancellation under explicit hypotheses. The 22 declarations listed in `lean/Check.lean` include definitions. The model has no formal identification with Schur $Q$-functions, the Macdonald kernel or Haiman's theorem. The finite exclusions are certified computationally in Appendix A.
+**Lean supplement.** The Lean 4.35 recurrence is a function on lists with integer coefficient lists as output. It verifies negative examples at 35, 36 and 44 and one witness for every weight above 44 by common insertion. It also evaluates the weight-nine boundary pair and proves elementary inequalities and scalar cancellation under explicit hypotheses. The 22 declarations listed in `lean/Check.lean` include definitions. The paper relates the recurrence to Schur $Q$-functions, the Macdonald kernel and Haiman's theorem; Lean checks the recurrence model. The finite exclusions are certified by the exact computation in Appendix A.
 
 ## AI-Assistance Disclosure
 

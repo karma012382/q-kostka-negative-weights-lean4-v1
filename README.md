@@ -2,7 +2,7 @@
 
 Kangsu Kim · KΛRMA Research · ORCID [0009-0003-3133-8151](https://orcid.org/0009-0003-3133-8151) · [KARMA082@proton.me](mailto:KARMA082@proton.me)
 
-Version 1.0.0 | 29 December 2026
+Version 1.0.1 | 30 December 2026
 
 [PDF](MANUSCRIPT.pdf) · [Markdown](MANUSCRIPT.md) · [TeX source](MANUSCRIPT.tex)
 
@@ -12,7 +12,7 @@ The correction refers to arXiv:2304.07439v1, which carries the journal reference
 
 ## Reproduce the checks
 
-Run these commands in an extracted copy with Python 3.10 or later. Only the standard library is required. Each run of `verify.py` takes about 1.5 minutes, depending on the machine.
+Run these commands in an extracted copy with Python 3.10 or later. Only the standard library is required.
 
 ```sh
 python -I -B -X utf8 verify.py
@@ -23,7 +23,7 @@ The first run ends with `BAD=0` and status 0. The second changes the expected co
 
 ## Lean supplement
 
-Place the Lean 4.35.0 executables, including leanchecker, leanexport and nanoda_bin, on PATH. Use a writable copy for the generated files. The Lean replay takes about 12 minutes, depending on the machine.
+Place the Lean 4.35.0 executables, including leanchecker, leanexport and nanoda_bin, on PATH. Use a writable copy for the generated files.
 
 ```sh
 python -I -B -X utf8 lean/replay.py
@@ -33,7 +33,7 @@ The supplement checks the recurrence model at the negative examples and the weig
 
 ## Build and integrity
 
-With pdfLaTeX, run the following commands from the package root. The second pass resolves cross-references. The manifest covers all distributed files except itself. Check it before rebuilding.
+With pdfLaTeX, run the following commands from the package root. The manifest covers all distributed files except itself. Check it before rebuilding.
 
 ```sh
 sha256sum -c SHA256SUMS.txt

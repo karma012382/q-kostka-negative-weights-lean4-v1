@@ -7,17 +7,17 @@
       "orcid": "0009-0003-3133-8151"
     }
   ],
-  "version": "1.0.0",
+  "version": "1.0.1",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "A weight classification for negative Q-Kostka coefficients, a first-part correction scoped to arXiv:2304.07439v1, short-input and hook bounds, and formulas for two-column Macdonald coefficients. Includes an exact integer verifier and a Lean recurrence model.",
+  "description": "Negative Q-Kostka coefficients occur exactly at weights 35, 36 and all weights from 44 onward. We correct the first-part stability formula in arXiv:2304.07439v1, prove short-input and hook bounds and give formulas for two-column Macdonald coefficients. The supplement includes an exact integer verifier and a Lean recurrence model.",
   "keywords": [
     "Q-Kostka polynomials",
     "Schur Q-functions",
     "Macdonald polynomials",
     "symmetric functions"
   ],
-  "publication_date": "2026-12-29",
+  "publication_date": "2026-12-30",
   "related_identifiers": [
     {
       "identifier": "arXiv:2612.36091",
