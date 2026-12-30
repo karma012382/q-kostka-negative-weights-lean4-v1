@@ -29,7 +29,7 @@ Place the Lean 4.35.0 executables, including leanchecker, leanexport and nanoda_
 python -I -B -X utf8 lean/replay.py
 ```
 
-The Grade C supplement checks the recurrence model at the negative examples and the weight-nine boundary pair. Appendix B gives its scope. The 22 declarations include definitions. The nanoda configuration permits no axioms.
+The supplement checks the recurrence model at the negative examples and the weight-nine boundary pair. Appendix B gives its scope. The 22 declarations include definitions. The nanoda configuration permits no axioms.
 
 ## Build and integrity
 
